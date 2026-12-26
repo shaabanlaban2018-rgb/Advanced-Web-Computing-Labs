@@ -1,0 +1,1 @@
+{"name":"webassembly-matrix-lab","private":true,"scripts":{"build":"asc matrix.ts -O3 --runtime stub --importMemory --noExportMemory --outFile matrix.wasm"},"devDependencies":{"assemblyscript":"0.28.21"}}

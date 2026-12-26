@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Matrix benchmark</title>
+<style>body{font:16px system-ui;max-width:790px;margin:40px auto;color:#153249}button{padding:12px}pre{background:#edf3f9;padding:18px;white-space:pre-wrap}</style>
+<h1>JavaScript vs WebAssembly</h1><p>Multiply square matrices with the same algorithm, verify output, and measure browser performance.</p><button onclick="benchmark().then(d=>document.querySelector('pre').textContent=JSON.stringify(d,null,2))">Run benchmark</button><pre>Waiting for benchmark.</pre>
+<script>
+function jsMultiply(a,b,c,n){for(let i=0;i<n;i++){for(let j=0;j<n;j++){let total=0;for(let k=0;k<n;k++)total+=a[i*n+k]*b[k*n+j];c[i*n+j]=total;}}}
+async function benchmark(){
+ const memory=new WebAssembly.Memory({initial:100,maximum:100});
+ const {instance}=await WebAssembly.instantiate(await (await fetch('matrix.wasm')).arrayBuffer(),{env:{memory,abort(){throw Error('WASM abort')}}});
+ const multiply=instance.exports.multiply, rows=[];
+ for(const n of [32,64,128,256]){
+  const count=n*n,a=new Float64Array(count),b=new Float64Array(count),c=new Float64Array(count);
+  for(let i=0;i<count;i++){a[i]=(i%23)/23;b[i]=(i%13)/13;}
+  const off=65536,bytes=count*8,wa=new Float64Array(memory.buffer,off,count),wb=new Float64Array(memory.buffer,off+bytes,count),wc=new Float64Array(memory.buffer,off+2*bytes,count),copy=new Float64Array(count);
+  wa.set(a);wb.set(b);
+  for(let i=0;i<5;i++){jsMultiply(a,b,c,n);multiply(off,off+bytes,off+2*bytes,n);}
+  let maxError=0;for(let i=0;i<count;i++)maxError=Math.max(maxError,Math.abs(c[i]-wc[i]));
+  if(maxError>1e-9)throw Error('Matrix output mismatch');
+  const repeats={32:200,64:60,128:10,256:2}[n];
+  function timed(fn,repeat){let t=performance.now();for(let r=0;r<repeat;r++)fn();return (performance.now()-t)/repeat;}
+  const jsFn=()=>jsMultiply(a,b,c,n),wasmFn=()=>multiply(off,off+bytes,off+2*bytes,n),transfer=()=>{wa.set(a);wb.set(b);copy.set(wc)},full=()=>{wa.set(a);wb.set(b);wasmFn();copy.set(wc)};
+  for(let trial=1;trial<=7;trial++){
+   let js,wasm,total;
+   if(trial%2){js=timed(jsFn,repeats);wasm=timed(wasmFn,repeats);total=timed(full,repeats);}
+   else{total=timed(full,repeats);wasm=timed(wasmFn,repeats);js=timed(jsFn,repeats);}
+   const copyMs=timed(transfer,Math.max(100,repeats));
+   rows.push({n,trial,repeats,js_ms:js,wasm_ms:wasm,wasm_with_copy_ms:total,copy_only_ms:copyMs,max_error:maxError});
+  }
+ }return rows;
+}
+</script></html>
