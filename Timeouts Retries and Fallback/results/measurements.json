@@ -1,0 +1,448 @@
+{
+  "plain": [
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 101,
+      "history": [],
+      "request": 1,
+      "mode": "plain",
+      "elapsed_ms": 3.399999998509884
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 2,
+      "mode": "plain",
+      "elapsed_ms": 653.6000000014901
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 103,
+      "history": [],
+      "request": 3,
+      "mode": "plain",
+      "elapsed_ms": 4.5
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 104,
+      "history": [],
+      "request": 4,
+      "mode": "plain",
+      "elapsed_ms": 2.7999999970197678
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 5,
+      "mode": "plain",
+      "elapsed_ms": 1.6000000014901161
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 106,
+      "history": [],
+      "request": 6,
+      "mode": "plain",
+      "elapsed_ms": 2.199999999254942
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 107,
+      "history": [],
+      "request": 7,
+      "mode": "plain",
+      "elapsed_ms": 2.300000000745058
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 8,
+      "mode": "plain",
+      "elapsed_ms": 653.6000000014901
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 109,
+      "history": [],
+      "request": 9,
+      "mode": "plain",
+      "elapsed_ms": 2.7999999970197678
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 110,
+      "history": [],
+      "request": 10,
+      "mode": "plain",
+      "elapsed_ms": 1.9000000022351742
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 111,
+      "history": [],
+      "request": 11,
+      "mode": "plain",
+      "elapsed_ms": 1.800000000745058
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 12,
+      "mode": "plain",
+      "elapsed_ms": 653
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 113,
+      "history": [],
+      "request": 13,
+      "mode": "plain",
+      "elapsed_ms": 2.199999999254942
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 114,
+      "history": [],
+      "request": 14,
+      "mode": "plain",
+      "elapsed_ms": 1.800000000745058
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 115,
+      "history": [],
+      "request": 15,
+      "mode": "plain",
+      "elapsed_ms": 1.699999999254942
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 16,
+      "mode": "plain",
+      "elapsed_ms": 658.9000000022352
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 117,
+      "history": [],
+      "request": 17,
+      "mode": "plain",
+      "elapsed_ms": 4.199999999254942
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 118,
+      "history": [],
+      "request": 18,
+      "mode": "plain",
+      "elapsed_ms": 5
+    },
+    {
+      "status": "failed",
+      "attempts": 1,
+      "retries": 0,
+      "value": null,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 19,
+      "mode": "plain",
+      "elapsed_ms": 3.2999999970197678
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 120,
+      "history": [],
+      "request": 20,
+      "mode": "plain",
+      "elapsed_ms": 2.900000002235174
+    }
+  ],
+  "protected": [
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 101,
+      "history": [],
+      "request": 1,
+      "mode": "protected",
+      "elapsed_ms": 3.600000001490116
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 103,
+      "history": [
+        "timeout"
+      ],
+      "request": 2,
+      "mode": "protected",
+      "elapsed_ms": 303.69999999925494
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 104,
+      "history": [],
+      "request": 3,
+      "mode": "protected",
+      "elapsed_ms": 1.800000000745058
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 106,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 4,
+      "mode": "protected",
+      "elapsed_ms": 59.399999998509884
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 107,
+      "history": [],
+      "request": 5,
+      "mode": "protected",
+      "elapsed_ms": 5.5
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 109,
+      "history": [
+        "timeout"
+      ],
+      "request": 6,
+      "mode": "protected",
+      "elapsed_ms": 304
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 110,
+      "history": [],
+      "request": 7,
+      "mode": "protected",
+      "elapsed_ms": 2.5
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 111,
+      "history": [],
+      "request": 8,
+      "mode": "protected",
+      "elapsed_ms": 2
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 113,
+      "history": [
+        "timeout"
+      ],
+      "request": 9,
+      "mode": "protected",
+      "elapsed_ms": 306.9000000022352
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 114,
+      "history": [],
+      "request": 10,
+      "mode": "protected",
+      "elapsed_ms": 2.899999998509884
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 115,
+      "history": [],
+      "request": 11,
+      "mode": "protected",
+      "elapsed_ms": 1.699999999254942
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 117,
+      "history": [
+        "timeout"
+      ],
+      "request": 12,
+      "mode": "protected",
+      "elapsed_ms": 303.80000000074506
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 118,
+      "history": [],
+      "request": 13,
+      "mode": "protected",
+      "elapsed_ms": 1.5
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 120,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 14,
+      "mode": "protected",
+      "elapsed_ms": 60.399999998509884
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 121,
+      "history": [],
+      "request": 15,
+      "mode": "protected",
+      "elapsed_ms": 1.800000000745058
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 123,
+      "history": [
+        "timeout"
+      ],
+      "request": 16,
+      "mode": "protected",
+      "elapsed_ms": 303.6000000014901
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 124,
+      "history": [],
+      "request": 17,
+      "mode": "protected",
+      "elapsed_ms": 1.8999999985098839
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 126,
+      "history": [
+        "Error: HTTP 503"
+      ],
+      "request": 18,
+      "mode": "protected",
+      "elapsed_ms": 54.899999998509884
+    },
+    {
+      "status": "success",
+      "attempts": 1,
+      "retries": 0,
+      "value": 127,
+      "history": [],
+      "request": 19,
+      "mode": "protected",
+      "elapsed_ms": 2.100000001490116
+    },
+    {
+      "status": "success",
+      "attempts": 2,
+      "retries": 1,
+      "value": 129,
+      "history": [
+        "timeout"
+      ],
+      "request": 20,
+      "mode": "protected",
+      "elapsed_ms": 303.69999999925494
+    }
+  ],
+  "offline": {
+    "status": "fallback",
+    "attempts": 4,
+    "retries": 3,
+    "value": 129,
+    "history": [
+      "TypeError: Failed to fetch",
+      "TypeError: Failed to fetch",
+      "TypeError: Failed to fetch",
+      "TypeError: Failed to fetch"
+    ]
+  }
+}
