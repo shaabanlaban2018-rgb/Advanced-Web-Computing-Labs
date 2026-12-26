@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Live Sensor Updates</title>
+<style>body{font:16px system-ui;max-width:760px;margin:40px auto;background:#f4f8fb;color:#14304a}button{padding:10px;margin:4px}pre{background:white;padding:16px;white-space:pre-wrap}</style>
+<h1>Live sensor updates</h1><p>Compare the same temperature feed using three communication methods.</p>
+<button onclick="start('REST')">REST polling</button><button onclick="start('SSE')">Server-Sent Events</button><button onclick="start('WebSocket')">WebSocket</button><pre id="result">Select a method.</pre>
+<script>
+const result=document.querySelector('#result');let cancel=()=>{};
+async function run(method, duration=6000){
+ const runId=Date.now()+Math.random().toString(36).slice(2);
+ let bytes=0,requests=0,updates=[],last=-1,stopped=false,close=()=>{};
+ const accept=(raw,overhead=0)=>{if(stopped)return;bytes+=new TextEncoder().encode(raw).length+overhead;const d=JSON.parse(raw);if(d.id!==last){last=d.id;updates.push({id:d.id,latency_ms:Math.max(0,Date.now()-d.created)});result.textContent=method+'\nTemperature: '+d.value+' C\nUnique updates: '+updates.length;}};
+ if(method==='REST'){const poll=async()=>{requests++;try{const r=await fetch('/rest?run='+runId,{cache:'no-store'});accept(await r.text());}catch(e){}};await poll();const timer=setInterval(poll,500);const cutoff=setTimeout(()=>clearInterval(timer),duration-100);close=()=>{clearInterval(timer);clearTimeout(cutoff)};}
+ if(method==='SSE'){requests=1;const s=new EventSource('/sse?run='+runId);s.onmessage=e=>accept(e.data,8);close=()=>s.close();}
+ if(method==='WebSocket'){requests=1;const w=new WebSocket('ws://'+location.host+'/ws?run='+runId);w.onmessage=e=>accept(e.data, e.data.length<126?2:4);close=()=>w.close();}
+ cancel=()=>{stopped=true;close();};
+ await new Promise(r=>setTimeout(r,duration));cancel();
+ const stats=await (await fetch('/stats?run='+runId)).json();
+ const data={method,duration_ms:duration,requests,connections_opened:stats.tcp_connections,bytes,updates};
+ result.textContent=JSON.stringify({...data,updates:updates.length},null,2);return data;
+}
+function start(m){cancel();run(m)}
+</script></html>

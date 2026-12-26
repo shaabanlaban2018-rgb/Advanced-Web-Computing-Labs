@@ -1,0 +1,804 @@
+[
+  {
+    "method": "REST",
+    "duration_ms": 6000,
+    "requests": 12,
+    "connections_opened": 1,
+    "bytes": 605,
+    "updates": [
+      {
+        "id": 6,
+        "latency_ms": 195.0009765625
+      },
+      {
+        "id": 8,
+        "latency_ms": 196.922607421875
+      },
+      {
+        "id": 10,
+        "latency_ms": 195.869873046875
+      },
+      {
+        "id": 12,
+        "latency_ms": 197.2578125
+      },
+      {
+        "id": 14,
+        "latency_ms": 194.643798828125
+      },
+      {
+        "id": 16,
+        "latency_ms": 189.989501953125
+      },
+      {
+        "id": 18,
+        "latency_ms": 191.900146484375
+      },
+      {
+        "id": 20,
+        "latency_ms": 190.443115234375
+      },
+      {
+        "id": 22,
+        "latency_ms": 156.906005859375
+      },
+      {
+        "id": 24,
+        "latency_ms": 151.845458984375
+      },
+      {
+        "id": 26,
+        "latency_ms": 147.580078125
+      },
+      {
+        "id": 28,
+        "latency_ms": 145.272705078125
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "method": "SSE",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1414,
+    "updates": [
+      {
+        "id": 31,
+        "latency_ms": 0.161865234375
+      },
+      {
+        "id": 32,
+        "latency_ms": 0.48046875
+      },
+      {
+        "id": 33,
+        "latency_ms": 0.896728515625
+      },
+      {
+        "id": 34,
+        "latency_ms": 0.800537109375
+      },
+      {
+        "id": 35,
+        "latency_ms": 0.091552734375
+      },
+      {
+        "id": 36,
+        "latency_ms": 1.44140625
+      },
+      {
+        "id": 37,
+        "latency_ms": 0
+      },
+      {
+        "id": 38,
+        "latency_ms": 0.862548828125
+      },
+      {
+        "id": 39,
+        "latency_ms": 0
+      },
+      {
+        "id": 40,
+        "latency_ms": 0.210205078125
+      },
+      {
+        "id": 41,
+        "latency_ms": 0.157958984375
+      },
+      {
+        "id": 42,
+        "latency_ms": 0
+      },
+      {
+        "id": 43,
+        "latency_ms": 0.079833984375
+      },
+      {
+        "id": 44,
+        "latency_ms": 0.4951171875
+      },
+      {
+        "id": 45,
+        "latency_ms": 0.971435546875
+      },
+      {
+        "id": 46,
+        "latency_ms": 9.622314453125
+      },
+      {
+        "id": 47,
+        "latency_ms": 0
+      },
+      {
+        "id": 48,
+        "latency_ms": 0.1875
+      },
+      {
+        "id": 49,
+        "latency_ms": 1.53759765625
+      },
+      {
+        "id": 50,
+        "latency_ms": 0
+      },
+      {
+        "id": 51,
+        "latency_ms": 0.334228515625
+      },
+      {
+        "id": 52,
+        "latency_ms": 0.71142578125
+      },
+      {
+        "id": 53,
+        "latency_ms": 0
+      },
+      {
+        "id": 54,
+        "latency_ms": 14.817626953125
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "method": "WebSocket",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1269,
+    "updates": [
+      {
+        "id": 55,
+        "latency_ms": 0.09521484375
+      },
+      {
+        "id": 56,
+        "latency_ms": 0.18798828125
+      },
+      {
+        "id": 57,
+        "latency_ms": 0.596435546875
+      },
+      {
+        "id": 58,
+        "latency_ms": 0.01513671875
+      },
+      {
+        "id": 59,
+        "latency_ms": 0.4111328125
+      },
+      {
+        "id": 60,
+        "latency_ms": 0
+      },
+      {
+        "id": 61,
+        "latency_ms": 0
+      },
+      {
+        "id": 62,
+        "latency_ms": 0.2080078125
+      },
+      {
+        "id": 63,
+        "latency_ms": 12.609619140625
+      },
+      {
+        "id": 64,
+        "latency_ms": 0.959228515625
+      },
+      {
+        "id": 65,
+        "latency_ms": 1.333251953125
+      },
+      {
+        "id": 66,
+        "latency_ms": 0.31298828125
+      },
+      {
+        "id": 67,
+        "latency_ms": 0.70751953125
+      },
+      {
+        "id": 68,
+        "latency_ms": 0
+      },
+      {
+        "id": 69,
+        "latency_ms": 0.931640625
+      },
+      {
+        "id": 70,
+        "latency_ms": 0
+      },
+      {
+        "id": 71,
+        "latency_ms": 14.191162109375
+      },
+      {
+        "id": 72,
+        "latency_ms": 1.448486328125
+      },
+      {
+        "id": 73,
+        "latency_ms": 0.0703125
+      },
+      {
+        "id": 74,
+        "latency_ms": 0.88037109375
+      },
+      {
+        "id": 75,
+        "latency_ms": 0.513671875
+      },
+      {
+        "id": 76,
+        "latency_ms": 0
+      },
+      {
+        "id": 77,
+        "latency_ms": 0.9482421875
+      },
+      {
+        "id": 78,
+        "latency_ms": 0
+      }
+    ],
+    "trial": 1
+  },
+  {
+    "method": "REST",
+    "duration_ms": 6000,
+    "requests": 12,
+    "connections_opened": 1,
+    "bytes": 610,
+    "updates": [
+      {
+        "id": 78,
+        "latency_ms": 112.74755859375
+      },
+      {
+        "id": 80,
+        "latency_ms": 84.307861328125
+      },
+      {
+        "id": 82,
+        "latency_ms": 63.706298828125
+      },
+      {
+        "id": 84,
+        "latency_ms": 79.60986328125
+      },
+      {
+        "id": 86,
+        "latency_ms": 73.37060546875
+      },
+      {
+        "id": 88,
+        "latency_ms": 66.99951171875
+      },
+      {
+        "id": 90,
+        "latency_ms": 42.59521484375
+      },
+      {
+        "id": 92,
+        "latency_ms": 42.945068359375
+      },
+      {
+        "id": 94,
+        "latency_ms": 39.68115234375
+      },
+      {
+        "id": 96,
+        "latency_ms": 35.0966796875
+      },
+      {
+        "id": 98,
+        "latency_ms": 33.537353515625
+      },
+      {
+        "id": 100,
+        "latency_ms": 36.6201171875
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "method": "SSE",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1375,
+    "updates": [
+      {
+        "id": 103,
+        "latency_ms": 0.53515625
+      },
+      {
+        "id": 104,
+        "latency_ms": 0.86572265625
+      },
+      {
+        "id": 105,
+        "latency_ms": 1.0380859375
+      },
+      {
+        "id": 106,
+        "latency_ms": 1.383056640625
+      },
+      {
+        "id": 107,
+        "latency_ms": 0
+      },
+      {
+        "id": 108,
+        "latency_ms": 1.77783203125
+      },
+      {
+        "id": 109,
+        "latency_ms": 0.076416015625
+      },
+      {
+        "id": 110,
+        "latency_ms": 0.51953125
+      },
+      {
+        "id": 111,
+        "latency_ms": 0
+      },
+      {
+        "id": 112,
+        "latency_ms": 10.91552734375
+      },
+      {
+        "id": 113,
+        "latency_ms": 0.161376953125
+      },
+      {
+        "id": 114,
+        "latency_ms": 0.51416015625
+      },
+      {
+        "id": 115,
+        "latency_ms": 0
+      },
+      {
+        "id": 116,
+        "latency_ms": 0.4033203125
+      },
+      {
+        "id": 117,
+        "latency_ms": 0
+      },
+      {
+        "id": 118,
+        "latency_ms": 0.1044921875
+      },
+      {
+        "id": 119,
+        "latency_ms": 0.5380859375
+      },
+      {
+        "id": 120,
+        "latency_ms": 7.0478515625
+      },
+      {
+        "id": 121,
+        "latency_ms": 0.031005859375
+      },
+      {
+        "id": 122,
+        "latency_ms": 0.414306640625
+      },
+      {
+        "id": 123,
+        "latency_ms": 0.5087890625
+      },
+      {
+        "id": 124,
+        "latency_ms": 0
+      },
+      {
+        "id": 125,
+        "latency_ms": 1.069091796875
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "method": "WebSocket",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1235,
+    "updates": [
+      {
+        "id": 127,
+        "latency_ms": 0.3896484375
+      },
+      {
+        "id": 128,
+        "latency_ms": 10.8251953125
+      },
+      {
+        "id": 129,
+        "latency_ms": 1.029052734375
+      },
+      {
+        "id": 130,
+        "latency_ms": 0.19775390625
+      },
+      {
+        "id": 131,
+        "latency_ms": 0.572265625
+      },
+      {
+        "id": 132,
+        "latency_ms": 0
+      },
+      {
+        "id": 133,
+        "latency_ms": 0.351318359375
+      },
+      {
+        "id": 134,
+        "latency_ms": 0
+      },
+      {
+        "id": 135,
+        "latency_ms": 0.08740234375
+      },
+      {
+        "id": 136,
+        "latency_ms": 0.51171875
+      },
+      {
+        "id": 137,
+        "latency_ms": 9.180908203125
+      },
+      {
+        "id": 138,
+        "latency_ms": 0.69287109375
+      },
+      {
+        "id": 139,
+        "latency_ms": 1.10546875
+      },
+      {
+        "id": 140,
+        "latency_ms": 0
+      },
+      {
+        "id": 141,
+        "latency_ms": 0.35888671875
+      },
+      {
+        "id": 142,
+        "latency_ms": 0
+      },
+      {
+        "id": 143,
+        "latency_ms": 0.009521484375
+      },
+      {
+        "id": 144,
+        "latency_ms": 0.229736328125
+      },
+      {
+        "id": 145,
+        "latency_ms": 10.83154296875
+      },
+      {
+        "id": 146,
+        "latency_ms": 0
+      },
+      {
+        "id": 147,
+        "latency_ms": 0
+      },
+      {
+        "id": 148,
+        "latency_ms": 0.25830078125
+      },
+      {
+        "id": 149,
+        "latency_ms": 1.536865234375
+      }
+    ],
+    "trial": 2
+  },
+  {
+    "method": "REST",
+    "duration_ms": 6000,
+    "requests": 12,
+    "connections_opened": 1,
+    "bytes": 622,
+    "updates": [
+      {
+        "id": 149,
+        "latency_ms": 222.536865234375
+      },
+      {
+        "id": 151,
+        "latency_ms": 224.613525390625
+      },
+      {
+        "id": 153,
+        "latency_ms": 240.205810546875
+      },
+      {
+        "id": 155,
+        "latency_ms": 210.879150390625
+      },
+      {
+        "id": 157,
+        "latency_ms": 210.979736328125
+      },
+      {
+        "id": 159,
+        "latency_ms": 209.472900390625
+      },
+      {
+        "id": 161,
+        "latency_ms": 211.990234375
+      },
+      {
+        "id": 163,
+        "latency_ms": 194.158447265625
+      },
+      {
+        "id": 165,
+        "latency_ms": 193.010498046875
+      },
+      {
+        "id": 167,
+        "latency_ms": 191.77490234375
+      },
+      {
+        "id": 169,
+        "latency_ms": 215.71484375
+      },
+      {
+        "id": 171,
+        "latency_ms": 183.486572265625
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "method": "SSE",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1438,
+    "updates": [
+      {
+        "id": 174,
+        "latency_ms": 0.732666015625
+      },
+      {
+        "id": 175,
+        "latency_ms": 0.12841796875
+      },
+      {
+        "id": 176,
+        "latency_ms": 0.126220703125
+      },
+      {
+        "id": 177,
+        "latency_ms": 0.525390625
+      },
+      {
+        "id": 178,
+        "latency_ms": 11.522705078125
+      },
+      {
+        "id": 179,
+        "latency_ms": 0.17724609375
+      },
+      {
+        "id": 180,
+        "latency_ms": 0
+      },
+      {
+        "id": 181,
+        "latency_ms": 0.038330078125
+      },
+      {
+        "id": 182,
+        "latency_ms": 1.134521484375
+      },
+      {
+        "id": 183,
+        "latency_ms": 0.827392578125
+      },
+      {
+        "id": 184,
+        "latency_ms": 0
+      },
+      {
+        "id": 185,
+        "latency_ms": 0.388671875
+      },
+      {
+        "id": 186,
+        "latency_ms": 5.255615234375
+      },
+      {
+        "id": 187,
+        "latency_ms": 0.58984375
+      },
+      {
+        "id": 188,
+        "latency_ms": 0.140380859375
+      },
+      {
+        "id": 189,
+        "latency_ms": 0
+      },
+      {
+        "id": 190,
+        "latency_ms": 0
+      },
+      {
+        "id": 191,
+        "latency_ms": 0.374267578125
+      },
+      {
+        "id": 192,
+        "latency_ms": 0.74560546875
+      },
+      {
+        "id": 193,
+        "latency_ms": 0.087890625
+      },
+      {
+        "id": 194,
+        "latency_ms": 8.66455078125
+      },
+      {
+        "id": 195,
+        "latency_ms": 0
+      },
+      {
+        "id": 196,
+        "latency_ms": 1.0498046875
+      },
+      {
+        "id": 197,
+        "latency_ms": 1.134033203125
+      }
+    ],
+    "trial": 3
+  },
+  {
+    "method": "WebSocket",
+    "duration_ms": 6000,
+    "requests": 1,
+    "connections_opened": 1,
+    "bytes": 1289,
+    "updates": [
+      {
+        "id": 198,
+        "latency_ms": 0.419921875
+      },
+      {
+        "id": 199,
+        "latency_ms": 0.5029296875
+      },
+      {
+        "id": 200,
+        "latency_ms": 0
+      },
+      {
+        "id": 201,
+        "latency_ms": 0.171630859375
+      },
+      {
+        "id": 202,
+        "latency_ms": 6.025634765625
+      },
+      {
+        "id": 203,
+        "latency_ms": 11.727294921875
+      },
+      {
+        "id": 204,
+        "latency_ms": 0.46533203125
+      },
+      {
+        "id": 205,
+        "latency_ms": 0
+      },
+      {
+        "id": 206,
+        "latency_ms": 0.189208984375
+      },
+      {
+        "id": 207,
+        "latency_ms": 0.552490234375
+      },
+      {
+        "id": 208,
+        "latency_ms": 0
+      },
+      {
+        "id": 209,
+        "latency_ms": 0.1025390625
+      },
+      {
+        "id": 210,
+        "latency_ms": 0.51025390625
+      },
+      {
+        "id": 211,
+        "latency_ms": 11.52978515625
+      },
+      {
+        "id": 212,
+        "latency_ms": 0.89990234375
+      },
+      {
+        "id": 213,
+        "latency_ms": 0.252685546875
+      },
+      {
+        "id": 214,
+        "latency_ms": 0.3828125
+      },
+      {
+        "id": 215,
+        "latency_ms": 0
+      },
+      {
+        "id": 216,
+        "latency_ms": 0
+      },
+      {
+        "id": 217,
+        "latency_ms": 0.259765625
+      },
+      {
+        "id": 218,
+        "latency_ms": 0.528076171875
+      },
+      {
+        "id": 219,
+        "latency_ms": 11.13037109375
+      },
+      {
+        "id": 220,
+        "latency_ms": 0
+      },
+      {
+        "id": 221,
+        "latency_ms": 0.1552734375
+      }
+    ],
+    "trial": 3
+  }
+]
