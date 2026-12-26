@@ -1,0 +1,11 @@
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 0, 'tcp_stalled': 0}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 0, 'tcp_stalled': 0}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 0, 'tcp_stalled': 0}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 83, 'tcp_stalled': 1}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 132, 'tcp_stalled': 2}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 200, 'tcp_stalled': 5}
+{'udp_seen': 0, 'udp_dropped': 0, 'tcp_chunks': 212, 'tcp_stalled': 7}
+{'udp_seen': 653, 'udp_dropped': 20, 'tcp_chunks': 271, 'tcp_stalled': 7}
+{'udp_seen': 1671, 'udp_dropped': 45, 'tcp_chunks': 271, 'tcp_stalled': 7}
+{'udp_seen': 2057, 'udp_dropped': 56, 'tcp_chunks': 271, 'tcp_stalled': 7}
+{'udp_seen': 2057, 'udp_dropped': 56, 'tcp_chunks': 271, 'tcp_stalled': 7}
